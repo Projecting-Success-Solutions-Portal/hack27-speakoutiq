@@ -1,0 +1,130 @@
+{
+  "event": {
+    "name": "hack27",
+    "slug": "hack27",
+    "repo": "hack27",
+    "topics": [
+      "solution-centre",
+      "hack27",
+      "microsoft-teams",
+      "microsoft-forms",
+      "youtube",
+      "hackathon",
+      "innovation",
+      "solution-design",
+      "pitching",
+      "judging",
+      "challenge1",
+      "data-visualisation",
+      "dashboards",
+      "survey-data",
+      "ndas",
+      "workplace-harassment",
+      "policy-reform",
+      "data-evidence",
+      "advocacy",
+      "next-js"
+    ],
+    "technologies": [
+      "Microsoft Teams",
+      "Microsoft Forms",
+      "YouTube",
+      "data-visualisation",
+      "dashboards",
+      "survey-data",
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "LLM",
+      "Tailwind CSS",
+      "Power BI",
+      "Microsoft Excel",
+      "PowerPoint",
+      "Python",
+      "Jupyter",
+      "pandas",
+      "scikit-learn",
+      "XGBoost",
+      "SHAP",
+      "NumPy",
+      "SciPy",
+      "matplotlib",
+      "Streamlit",
+      "Plotly",
+      "Ollama",
+      "AI",
+      "large-language-models",
+      "Microsoft 365",
+      "local-ai-models"
+    ]
+  },
+  "visibility": {
+    "event_repo": "public",
+    "team_repos": "public"
+  },
+  "repos": [
+    {
+      "type": "team",
+      "challenge_name": "Speak Out Revolution \u2013 Breaking the Silence",
+      "challenge_description": "This challenge, presented by Speak Out Revolution, focuses on uncovering compelling, data\u2011driven evidence that demonstrates the real harm caused by the misuse of non\u2011disclosure agreements (NDAs) in cases of workplace bullying, harassment and abuse. Participants are asked to analyse and visualise anonymised survey data to reveal patterns of NDA misuse across organisations, sectors and geographies, producing robust insights that can support survivor\u2011centred legislative reform in the UK and internationally.",
+      "challenge_slug": "challenge1",
+      "team_name": "SpeakOutIQ",
+      "team_slug": "f",
+      "name": "hack27-speakoutiq",
+      "child_repo_path": "submissions/hack27-challenge1-f",
+      "url": "https://github.com/Projecting-Success-Solutions-Portal/hack27-speakoutiq.git",
+      "description": "SpeakOutIQ built SpeakOutIQ, a policy decision\u2011support platform that combines statistical analysis with an interactive dashboard and optional locally hosted AI to translate NDA misuse evidence into clear, policy\u2011ready insights. The solution is designed to help campaigners and legislators explore harm, reporting behaviour and sector patterns without requiring technical expertise.",
+      "key_outcomes": "Reduces time and cognitive effort for policymakers to interpret NDA evidence by automatically generating prioritised insights and plain\u2011English policy briefs, enabling faster and more confident reform discussions.",
+      "important_files": [
+        {
+          "path": "SpeakOutIQ/nda_impact_engine.py",
+          "purpose": "Main Streamlit application providing an interactive policy decision\u2011support dashboard."
+        },
+        {
+          "path": "SpeakOutIQ/insight_engine.py",
+          "purpose": "Generates statistically backed, plain\u2011English insight cards tailored for policymakers."
+        },
+        {
+          "path": "SpeakOutIQ/interactive_dashboard.py",
+          "purpose": "Implements interactive charts, slicers and drill\u2011downs for exploring NDA and harm patterns."
+        },
+        {
+          "path": "SpeakOutIQ/README.md",
+          "purpose": "Documentation explaining setup, usage and optional local AI policy brief generation."
+        }
+      ],
+      "required_fields": {
+        "summary": "A policy\u2011facing dashboard that turns NDA misuse survey data into prioritised, plain\u2011English insights.",
+        "problem": "NDA misuse evidence is complex and difficult for non\u2011technical policymakers to explore and interpret confidently.",
+        "approach": "Combine statistical testing with an interactive Streamlit dashboard and optional locally hosted LLMs for grounded policy translation.",
+        "deliverables": "Interactive Streamlit dashboard, automated insight cards, prioritisation engine and optional AI\u2011assisted policy briefs."
+      },
+      "thumbnail_path": "",
+      "topics": [
+        "solution-centre",
+        "hack27",
+        "challenge1",
+        "python",
+        "streamlit",
+        "pandas",
+        "scipy",
+        "plotly",
+        "ollama",
+        "ndas",
+        "policy-evidence",
+        "interactive-dashboard",
+        "data-visualisation",
+        "decision-support"
+      ],
+      "technologies": [
+        "Python",
+        "Streamlit",
+        "pandas",
+        "SciPy",
+        "Plotly",
+        "Ollama"
+      ],
+      "members": []
+    }
+  ]
+}
